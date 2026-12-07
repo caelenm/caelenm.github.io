@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanity Checks</title>
+  <link rel="stylesheet" href="report.css">
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="snapshot.css">
+  <script src="snapshot.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="snapshot-banner" role="note"><b>Cached snapshot, not live.</b> These are real results from the project's recorded runs, built on 2026-12-07. Nothing here runs in real time: every number was computed before this page was made, and the node examples are a fixed sample of 30 saved test predictions per button and model.</div>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <div class="eyebrow">CS555 course project · results dashboard</div>
+        <h1>Sanity checks and coverage</h1>
+      </div>
+      <div class="meta" id="header-meta"></div>
+    </header>
+    <nav class="pages" aria-label="Dashboard pages">
+      <a href="index.html" data-keep="index.html">Overview</a>
+      <a href="questions.html" data-keep="questions.html">Research questions</a>
+      <a href="methods.html" data-keep="methods.html">Methods</a>
+      <a href="contrasts.html" data-keep="contrasts.html">Contrasts</a>
+      <a href="datasets.html" data-keep="datasets.html">Across datasets</a>
+      <a href="classify.html" data-keep="classify.html">Classify a node</a>
+      <a href="walkthrough.html">Explain a node</a>
+      <a href="explain.html">Explanation details</a>
+      <a href="attention.html">GAT attention</a>
+      <a href="checks.html" data-keep="checks.html" aria-current="page">Checks</a>
+    </nav>
+
+    <div id="check-banner" class="check-banner" hidden></div>
+
+    <form class="controls" id="controls" aria-label="Page settings">
+      <div class="control push">
+        <button type="button" class="ghost" id="theme-toggle">Theme: auto</button>
+      </div>
+    </form>
+
+    <noscript>
+      <p class="notice">This page draws its tables with JavaScript.</p>
+    </noscript>
+
+    <main>
+      <section id="checks" aria-labelledby="checks-title">
+        <h2 id="checks-title">Sanity checks</h2>
+        <p class="lede">Recomputed from the results database when this server started. A failure also shows at the top of every page.</p>
+        <div class="panel panel-pad" id="database-facts"></div>
+        <div class="panel table-panel">
+          <div class="table-scroll" id="checks-table"></div>
+        </div>
+        <div id="failed-entries"></div>
+      </section>
+    </main>
+
+    <footer id="page-footer"></footer>
+  </div>
+  <div class="tooltip" id="tooltip" role="status" hidden></div>
+</body>
+</html>

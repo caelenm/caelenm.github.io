@@ -1,0 +1,6 @@
+/* Static snapshot only: the banner that says the page is cached, not live. */
+.snapshot-banner { position: sticky; top: 0; z-index: 20; padding: 8px 16px;
+  font-size: 13.5px; line-height: 1.45; color: var(--text);
+  background: var(--accent-soft); border-bottom: 1px solid var(--border);
+  text-align: center; }
+.snapshot-banner b { color: var(--accent); }
