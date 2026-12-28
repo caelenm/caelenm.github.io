@@ -4,7 +4,7 @@
   "callback": "https://cake.cash/lnurlp/excellentpocket1675/invoice",
   "minSendable": 1000,
   "maxSendable": 10000000000,
-  "metadata": "[[\"text/identifier\",\"me@caelen.ca\"],[\"text/plain\",\"Send BTC to Caelen\"]]",
+  "metadata": "[["text/plain","Pay to excellentpocket1675@cake.cash"],["text/identifier","excellentpocket1675@cake.cash"]]",
   "payerData": {
     "name": { "mandatory": false },
     "email": { "mandatory": false },
