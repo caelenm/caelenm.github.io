@@ -1,19 +1,13 @@
 {
   "tag": "payRequest",
   "commentAllowed": 255,
-  "callback": "https://cake.cash/.well-known/lnurlp/excellentpocket1675",
+  "callback": "https://cake.cash/lnurlp/excellentpocket1675/invoice",
   "minSendable": 1000,
   "maxSendable": 10000000000,
   "metadata": "[[\"text/identifier\",\"me@caelen.ca\"],[\"text/plain\",\"Send BTC to Caelen\"]]",
   "payerData": {
-    "name": {
-      "mandatory": false
-    },
-    "email": {
-      "mandatory": false
-    },
-    "pubkey": {
-      "mandatory": false
-    }
+    "name": { "mandatory": false },
+    "email": { "mandatory": false },
+    "pubkey": { "mandatory": false }
   }
 }
